@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background: black;
+  color: white;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: skyblue;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* Button group */
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background: skyblue;
+  color: black;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: black;
+  color: white;
+  border: 1px solid skyblue;
+}
+
+/* Profile */
+#profile {
+  padding: 40px 20px;
+  background: #f4f4f4;
+}
+
+#profile img {
+  margin-bottom: 15px;
+  border: 3px solid skyblue;
+}
+
+/* About */
+#about {
+  padding: 40px 20px;
+}
+
+#about h2 {
+  color: skyblue;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+#skills {
+  background: #f4f4f4;
+  padding: 40px 20px;
+  text-align: left;
+}
+
+#skills h2 {
+  text-align: center;
+  color: skyblue;
+  margin-bottom: 20px;
+}
+
+#skills ul {
+  list-style-type: none;
+}
+
+#skills li {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
